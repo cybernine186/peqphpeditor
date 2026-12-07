@@ -67,8 +67,8 @@ $expansion_limit = env('EXPANSION_LIMIT', 22);
 /**
  * How NPCs are listed. 1 = by NPCID (zoneidnumber*1000), 2 = By spawn2 entry
  */
-$npc_list         = 1;
-$spawngroup_limit = 150;
+$npc_list         = env('NPC_LIST', 1);
+$spawngroup_limit = env('SPAWNGROUP_LIMIT', 150);
 
 /**
  * Dont want to have to type the username and password every time you start the editor?
@@ -77,8 +77,8 @@ $spawngroup_limit = 150;
  *
  * (default login: admin  pw: password)
  */
-$login    = '';
-$password = '';
+$login    = env('LOGIN', '');
+$password = env('PASSWORD', '');
 
 /**
  * Logs directory location
@@ -115,12 +115,12 @@ $enable_guest_mode = env('GUEST_MODE_ENABLE', 1);
 /**
  * Path for quests without trailing slash
  */
-$quest_path = "/path/to/quests";
+$quest_path = env('QUESTS', "/quests");
 
 /**
  * Perl scripts
  */
-$perl_path     = "perl";
+$perl_path     = env('PERL', "perl");
 $perl_log_file = $logs_dir . "/perl_log_$filetime.log";
 
 ?>
